@@ -1,2 +1,2 @@
 # segpro-ci-cd
-CYPRESS_AutoTester_FirstProject
+CYPRESS_AutoTester_SecondProject
